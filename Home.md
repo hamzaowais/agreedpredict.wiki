@@ -16,6 +16,7 @@ This is just the demo data of the MIMIC DATABASE.
   		"database" : 'demo_mimic'
 	}
 `
+  
 `"iEXPLORECC":{
 		"host"     : 'localhost',
   		"user"     : 'root',
