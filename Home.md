@@ -8,4 +8,7 @@ https://mimic.physionet.org/
   
 This is just the demo data of the MIMIC DATABASE.
   
+![](https://github.com/hamzaowais/agreedpredict/blob/master/demo.gif)
+
+  
 
